@@ -1,6 +1,6 @@
 ## Hey, I'm cco. 
 
-Sysadmin, systems analyst, and developer. I am also the owner of IT consultancy business.
+Sysadmin, systems analyst, and developer.
 
 Outside of general administration and development, I also have a love for security. Much of my senior capstone centered around building command centers for malware distribution (in the "approved by the university" sense 👻).
 
